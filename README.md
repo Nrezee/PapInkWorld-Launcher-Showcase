@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/6f24c587-1298-4285-b133-6c075c8e6109
 
 ## What's left to implement ?
 
-`- Comments, tests, documentation and deployment`
+`- tests, documentation and deployment`
 
 
 
