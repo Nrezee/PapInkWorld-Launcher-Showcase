@@ -8,7 +8,7 @@
 ### PapInkWorld will be a brand new indie game developed by Nurezee Studios.
 ### You can find more information on the website "Info" page.
 
-### The launcher is used to manage the game folder. The informations about the .exe are collected, then they are displayed.
+### The launcher is used to manage the game folder. The information about the .exe are collected, then they are displayed.
 
 ### PapInkWorld news and updates can also be consulted.
 
@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/ba64fbe9-324f-4c4a-99af-ffcfa7870e11
 
 `- API REST (GET only)`
 
-`- JSON files (collect informations from the internet)`
+`- JSON files (collect information from the internet)`
 
 `- Wallpaper Engine (animated background)`
 
