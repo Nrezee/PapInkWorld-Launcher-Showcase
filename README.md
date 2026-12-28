@@ -12,10 +12,7 @@
 
 ### PapInkWorld news and updates can also be consulted.
 
-
-https://github.com/user-attachments/assets/c7e858e8-810c-4441-9ad3-a88795c763b9
-
-
+https://github.com/user-attachments/assets/ba64fbe9-324f-4c4a-99af-ffcfa7870e11
 
 ## What technologies did I use ? 
 
@@ -33,9 +30,7 @@ https://github.com/user-attachments/assets/c7e858e8-810c-4441-9ad3-a88795c763b9
 
 `- Registry Key (launch the app at start)`
 
-
-
-https://github.com/user-attachments/assets/6fd47edd-ca58-4c9b-a33d-97f9c011e852
+https://github.com/user-attachments/assets/6f24c587-1298-4285-b133-6c075c8e6109
 
 
 ## What's left to implement ?
