@@ -618,7 +618,7 @@ namespace Launcher
 
         private void BtnPFP_Click(object sender, RoutedEventArgs e)
         {
-            var url = ("https://github.com/Nurezee");
+            var url = ("https://github.com/Nrezee");
 
             API.LiensdeRedirection(url);
         }
